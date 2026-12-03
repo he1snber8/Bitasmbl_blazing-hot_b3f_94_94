@@ -1,0 +1,268 @@
+{
+  "branch": "bitasmbl/evaluations/07c70b9b-a959-49a5-a66d-df17e2ef050b-03/12/2026-project-evaluation-Bitasmbl_blazing-hot_b3f_94_94",
+  "projectApplicationId": 94,
+  "projectApplicationLinkedRepoId": 94,
+  "files": [
+    {
+      "file": "frontend/Components/Clients/ClientView.razor",
+      "requirementId": 905,
+      "fileActivity": {
+        "editEvents": 4,
+        "activeDurationSec": 67,
+        "idleBreaks": 1,
+        "editIntervals": {
+          "averageSec": 2500.5,
+          "medianSec": 42,
+          "rapidEdits": 0,
+          "pauses": 1,
+          "longPauses": 1
+        },
+        "diffStats": {
+          "linesAdded": 33,
+          "linesDeleted": 13
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "3babb1f510eb05d65a8fbcc51808dddb8af2d2ce",
+        "mode": "100644",
+        "type": "blob"
+      }
+    },
+    {
+      "file": "frontend/Components/Forms/FormLol.razor",
+      "requirementId": 906,
+      "fileActivity": {
+        "editEvents": 5,
+        "activeDurationSec": 369,
+        "idleBreaks": 1,
+        "editIntervals": {
+          "averageSec": 1756,
+          "medianSec": 165,
+          "rapidEdits": 0,
+          "pauses": 1,
+          "longPauses": 1
+        },
+        "diffStats": {
+          "linesAdded": 16,
+          "linesDeleted": 13
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "7897b3b716ea1b24246a577672b8c75527bb57b1",
+        "mode": "100644",
+        "type": "blob"
+      }
+    },
+    {
+      "file": "frontend/Components/Layout/MainLayout.razor",
+      "requirementId": 904,
+      "fileActivity": {
+        "editEvents": 9,
+        "activeDurationSec": 204,
+        "idleBreaks": 3,
+        "editIntervals": {
+          "averageSec": 2444.222222222222,
+          "medianSec": 60,
+          "rapidEdits": 1,
+          "pauses": 3,
+          "longPauses": 3
+        },
+        "diffStats": {
+          "linesAdded": 66,
+          "linesDeleted": 41
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "1f4cd8253c996e9b5a5dad2b946139cf15bea24b",
+        "mode": "100644",
+        "type": "blob"
+      }
+    },
+    {
+      "file": "frontend/Components/Layout/MyMainLayour.razor",
+      "requirementId": 904,
+      "fileActivity": {
+        "editEvents": 4,
+        "activeDurationSec": 141,
+        "idleBreaks": 1,
+        "editIntervals": {
+          "averageSec": 3826.25,
+          "medianSec": 100,
+          "rapidEdits": 0,
+          "pauses": 1,
+          "longPauses": 1
+        },
+        "diffStats": {
+          "linesAdded": 34,
+          "linesDeleted": 12
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "0733ddf348e1b5937c6b510e585ee9880b5ea3f4",
+        "mode": "100644",
+        "type": "blob"
+      }
+    },
+    {
+      "file": "frontend/Components/Layout/MyNavMenu.razor",
+      "requirementId": 904,
+      "fileActivity": {
+        "editEvents": 6,
+        "activeDurationSec": 255,
+        "idleBreaks": 2,
+        "editIntervals": {
+          "averageSec": 2569.833333333333,
+          "medianSec": 215,
+          "rapidEdits": 1,
+          "pauses": 2,
+          "longPauses": 2
+        },
+        "diffStats": {
+          "linesAdded": 44,
+          "linesDeleted": 15
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "72eedd882d22789a4d0f7ce25985ad7f89392ca7",
+        "mode": "100644",
+        "type": "blob"
+      }
+    },
+    {
+      "file": "frontend/Components/Layout/NavMenu.razor",
+      "requirementId": 904,
+      "fileActivity": {
+        "editEvents": 3,
+        "activeDurationSec": 25,
+        "idleBreaks": 1,
+        "editIntervals": {
+          "averageSec": 5622.666666666667,
+          "medianSec": 8434,
+          "rapidEdits": 0,
+          "pauses": 1,
+          "longPauses": 1
+        },
+        "diffStats": {
+          "linesAdded": 39,
+          "linesDeleted": 4
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "6e0bba119fb0c032ad6f8e82a04907dcd885db13",
+        "mode": "100644",
+        "type": "blob"
+      }
+    },
+    {
+      "file": "frontend/Components/Pages/Clients/Client.razor",
+      "requirementId": 904,
+      "fileActivity": {
+        "editEvents": 2,
+        "activeDurationSec": 0,
+        "idleBreaks": 1,
+        "editIntervals": {
+          "averageSec": 4369,
+          "medianSec": 8738,
+          "rapidEdits": 0,
+          "pauses": 1,
+          "longPauses": 1
+        },
+        "diffStats": {
+          "linesAdded": 7,
+          "linesDeleted": 1
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "6d85a0f7a069d9e9ec5255392eca4f0d1a06f0b9",
+        "mode": "100644",
+        "type": "blob"
+      }
+    },
+    {
+      "file": "frontend/Pages/Clients/Huh.razor",
+      "requirementId": 904,
+      "fileActivity": {
+        "editEvents": 4,
+        "activeDurationSec": 183,
+        "idleBreaks": 1,
+        "editIntervals": {
+          "averageSec": 2012.4999999999998,
+          "medianSec": 144,
+          "rapidEdits": 0,
+          "pauses": 1,
+          "longPauses": 1
+        },
+        "diffStats": {
+          "linesAdded": 13,
+          "linesDeleted": 12
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "0bb5e4bece1b1c4a89df5a3447cd9b8917b3559a",
+        "mode": "100644",
+        "type": "blob"
+      }
+    },
+    {
+      "file": "frontend/Pages/Clients/SomePage.razor",
+      "requirementId": 904,
+      "fileActivity": {
+        "editEvents": 6,
+        "activeDurationSec": 306,
+        "idleBreaks": 1,
+        "editIntervals": {
+          "averageSec": 1407,
+          "medianSec": 121,
+          "rapidEdits": 1,
+          "pauses": 1,
+          "longPauses": 1
+        },
+        "diffStats": {
+          "linesAdded": 22,
+          "linesDeleted": 14
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "9bbc192fa0869d7b5d31eea3d8523e1b2fd08e60",
+        "mode": "100644",
+        "type": "blob"
+      }
+    }
+  ]
+}
