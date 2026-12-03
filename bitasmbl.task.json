@@ -1,0 +1,36 @@
+{
+  "branch": "bitasmbl/evaluations/a654aa24-222d-43ac-ba78-5ab6163d31a7-03/12/2026-905-14/3",
+  "projectApplicationId": 94,
+  "projectApplicationLinkedRepoId": 94,
+  "files": [
+    {
+      "file": "frontend/Components/Clients/ClientView.razor",
+      "requirementId": 905,
+      "fileActivity": {
+        "editEvents": 2,
+        "activeDurationSec": 25,
+        "idleBreaks": 0,
+        "editIntervals": {
+          "averageSec": 12.5,
+          "medianSec": 25,
+          "rapidEdits": 0,
+          "pauses": 0,
+          "longPauses": 0
+        },
+        "diffStats": {
+          "linesAdded": 21,
+          "linesDeleted": 1
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "3babb1f510eb05d65a8fbcc51808dddb8af2d2ce",
+        "mode": "100644",
+        "type": "blob"
+      }
+    }
+  ]
+}
