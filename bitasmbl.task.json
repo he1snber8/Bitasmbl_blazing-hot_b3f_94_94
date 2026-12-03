@@ -1,0 +1,65 @@
+{
+  "branch": "bitasmbl/evaluations/345e0a90-920b-48a1-ae00-595222c5662d-03/12/2026-904-17/3",
+  "projectApplicationId": 94,
+  "projectApplicationLinkedRepoId": 94,
+  "files": [
+    {
+      "file": "frontend/Components/Layout/MyMainLayour.razor",
+      "requirementId": 904,
+      "fileActivity": {
+        "editEvents": 2,
+        "activeDurationSec": 100,
+        "idleBreaks": 0,
+        "editIntervals": {
+          "averageSec": 50,
+          "medianSec": 100,
+          "rapidEdits": 0,
+          "pauses": 0,
+          "longPauses": 0
+        },
+        "diffStats": {
+          "linesAdded": 22,
+          "linesDeleted": 0
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "0733ddf348e1b5937c6b510e585ee9880b5ea3f4",
+        "mode": "100644",
+        "type": "blob"
+      }
+    },
+    {
+      "file": "frontend/Components/Layout/MyNavMenu.razor",
+      "requirementId": 904,
+      "fileActivity": {
+        "editEvents": 2,
+        "activeDurationSec": 215,
+        "idleBreaks": 0,
+        "editIntervals": {
+          "averageSec": 107.5,
+          "medianSec": 215,
+          "rapidEdits": 0,
+          "pauses": 0,
+          "longPauses": 0
+        },
+        "diffStats": {
+          "linesAdded": 30,
+          "linesDeleted": 1
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "72eedd882d22789a4d0f7ce25985ad7f89392ca7",
+        "mode": "100644",
+        "type": "blob"
+      }
+    }
+  ]
+}
